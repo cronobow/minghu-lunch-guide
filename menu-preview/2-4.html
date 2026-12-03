@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b31">
+  <script src="./theme.js"></script>
+  <title>2.4 看前處理、烹調、配膳與出餐｜115 年度午餐供應委員會線上研習資料站</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./lesson.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#slides">跳到投影片</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="site-home" href="./index.html">115 年度午餐供應委員會線上研習資料站</a>
+      <div class="masthead-actions">
+        <button type="button" id="menu-toggle" class="nav-toggle" aria-controls="lesson-sidebar" aria-expanded="false">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span>目錄</span>
+        </button>
+        <button type="button" id="theme-toggle" class="theme-toggle" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span class="theme-track" aria-hidden="true">
+            <span class="theme-thumb"></span>
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.95 13.34a9 9 0 0 1-10.29-10.29 9 9 0 1 0 10.29 10.29Z"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="lesson-layout">
+    <aside id="lesson-sidebar" class="sidebar">
+      <nav class="chapter-nav" aria-labelledby="chapter-nav-title">
+        <div class="sidebar-heading">
+          <h2 id="chapter-nav-title">課程目錄</h2>
+          <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="chapter-nav-content" aria-expanded="true" aria-label="收合課程目錄" title="收合課程目錄">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M9 5v14"></path>
+              <path class="sidebar-toggle-arrow" d="m16.5 9-3 3 3 3"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="chapter-nav-content">
+          <details class="course-toc">
+            <summary><span class="toc-number">1</span><span>對孩子成長有幫助的菜單審查</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./index.html"><span class="toc-number">1.1</span><span>收到菜單，先看哪些資料</span></a></li>
+              <li><a href="./1-2.html"><span class="toc-number">1.2</span><span>看懂六大類食物和營養份數</span></a></li>
+              <li><a href="./1-3.html"><span class="toc-number">1.3</span><span>讀懂午餐營養基準</span></a></li>
+              <li><a href="./1-4.html"><span class="toc-number">1.4</span><span>按年段核對各類食物</span></a></li>
+              <li><a href="./1-5.html"><span class="toc-number">1.5</span><span>逐項核對食材與烹調方式</span></a></li>
+              <li><a href="./1-6.html"><span class="toc-number">1.6</span><span>比對月分析、退修與核准</span></a></li>
+              <li><a href="./1-7.html"><span class="toc-number">1.7</span><span>拿一份菜單練習審查</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc" open>
+            <summary><span class="toc-number">2</span><span>午餐監廚與訪廠注意事項</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./kitchen-visit.html"><span class="toc-number">2.1</span><span>訪廠前準備與入場</span></a></li>
+              <li><a href="./2-2.html"><span class="toc-number">2.2</span><span>看作業區、動線與人員衛生</span></a></li>
+              <li><a href="./2-3.html"><span class="toc-number">2.3</span><span>看環境、設備與清潔</span></a></li>
+              <li><a href="./2-4.html" aria-current="page"><span class="toc-number">2.4</span><span>看前處理、烹調、配膳與出餐</span></a></li>
+              <li><a href="./2-5.html"><span class="toc-number">2.5</span><span>查常溫、冷藏與冷凍庫房</span></a></li>
+              <li><a href="./2-6.html"><span class="toc-number">2.6</span><span>核對文件、餐點留樣與缺失追蹤</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc">
+            <summary><span class="toc-number">3</span><span>認識校園食材登錄平臺</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./food-platform.html"><span class="toc-number">3.1</span><span>查指定學校的每日菜單</span></a></li>
+              <li><a href="./3-2.html"><span class="toc-number">3.2</span><span>從一道菜查食材、供應商與營養</span></a></li>
+              <li><a href="./3-3.html"><span class="toc-number">3.3</span><span>查標章、溯源碼與驗證狀態</span></a></li>
+              <li><a href="./3-4.html"><span class="toc-number">3.4</span><span>了解資料怎麼從驗收上傳</span></a></li>
+              <li><a href="./3-5.html"><span class="toc-number">3.5</span><span>判讀「無菜單資料」與「不供餐」</span></a></li>
+            </ol>
+          </details>
+        </div>
+      </nav>
+      <div class="sidebar-resize" tabindex="0" role="separator" aria-label="調整章節目錄寬度" aria-controls="lesson-sidebar" aria-orientation="vertical" aria-valuemin="216" aria-valuemax="360" aria-valuenow="248"></div>
+    </aside>
+    <main>
+      <div class="intro">
+        <div class="shell">
+          <p class="lesson-label">第二堂 · 午餐監廚與訪廠注意事項</p>
+          <h1 id="section-title"><span class="heading-number">2.4</span> 看前處理、烹調、配膳與出餐</h1>
+        </div>
+      </div>
+      <div id="slides" class="shell lesson-body">
+        <section class="slide-group" id="production" tabindex="-1" aria-labelledby="section-title">
+          <aside class="section-summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">章節摘要</h2>
+            <ul>
+              <li>配膳時熟食加蓋，手套定時更換，破損立即換新。</li>
+              <li>生熟食和器具分開。食材與餐點離地、離牆至少 5 公分。</li>
+              <li>分裝調味料要標品名和效期。出餐推車、車廂保持清潔，餐點不落地。</li>
+            </ul>
+          </aside>
+          <figure class="slide" id="slide-1327">
+            <div class="figure-head"><span>配膳區的分工、加蓋與手套</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H22M7S">22:07</time></span></div>
+            <a class="open-frame" href="./assets/c2/1327.webp" aria-label="放大投影片，配膳區的分工、加蓋與手套">
+              <img src="./assets/c2/1327.webp" width="1600" height="899" alt="配膳區的分工、加蓋與手套的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>配膳區是全廠清潔要求最高的區域，要和其他區域隔開。工作人員進入前徹底洗手、消毒，配膳時採專責分工，以減少交叉汙染。</p>
+              <p>配膳用的手套要定時更換，破損時立即換新。等待配膳的熟食要離地、離牆並加蓋。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1397">
+            <div class="figure-head"><span>熟食等待配膳時要加蓋</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H23M17S">23:17</time></span></div>
+            <a class="open-frame" href="./assets/c2/1397.webp" aria-label="放大投影片，熟食等待配膳時要加蓋">
+              <img src="./assets/c2/1397.webp" width="1600" height="899" alt="熟食等待配膳時要加蓋的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>熟食烹調完成後，等候配膳時就要加蓋。左圖有完整遮蓋，右圖的菜餚直接放在空氣中，應補上防護。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1417">
+            <div class="figure-head"><span>瀝水與裸露餐點</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H23M37S">23:37</time></span></div>
+            <a class="open-frame" href="./assets/c2/1417.webp" aria-label="放大投影片，瀝水與裸露餐點">
+              <img src="./assets/c2/1417.webp" width="1600" height="899" alt="瀝水與裸露餐點的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>照片裡的廠商在瀝水籃下方放了容器，水就不會直接滴到地面，能減少積水和滑倒。這一區的熟食仍露在空氣中，等候配膳時也需要加蓋或適當遮擋。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1457">
+            <div class="figure-head"><span>待送餐點與推車</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H24M17S">24:17</time></span></div>
+            <a class="open-frame" href="./assets/c2/1457.webp" aria-label="放大投影片，待送餐點與推車">
+              <img src="./assets/c2/1457.webp" width="1600" height="899" alt="待送餐點與推車的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>配膳完成、等待配送的餐點要離地、離牆，放在乾淨的專用推車上。右圖把待出餐的湯桶放上平時放電鍋的層架車，應改用指定的推車。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1477">
+            <div class="figure-head"><span>推車清潔與湯汁外溢</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H24M37S">24:37</time></span></div>
+            <a class="open-frame" href="./assets/c2/1477.webp" aria-label="放大投影片，推車清潔與湯汁外溢">
+              <img src="./assets/c2/1477.webp" width="1600" height="899" alt="推車清潔與湯汁外溢的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>左圖推車和層架上有菜渣及發黴的情形，右圖可見湯料溢出並沾在餐桶外壁。巡查時要看放餐點的推車、層架和餐桶有沒有清理乾淨。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1507">
+            <div class="figure-head"><span>前處理和烹調的生熟食區隔</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H25M7S">25:07</time></span></div>
+            <a class="open-frame" href="./assets/c2/1507.webp" aria-label="放大投影片，前處理和烹調的生熟食區隔">
+              <img src="./assets/c2/1507.webp" width="1600" height="899" alt="前處理和烹調的生熟食區隔的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>前處理和烹調時，刀具、砧板、菜籃等器具要依生熟食分開使用，食材也要分開存放。食材和餐點<strong>離地、離牆至少 5 公分</strong>，放在乾淨的層架或容器上，完整包裝或加蓋。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1562">
+            <div class="figure-head"><span>器具如何辨認與存放</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H26M2S">26:02</time></span></div>
+            <a class="open-frame" href="./assets/c2/1562.webp" aria-label="放大投影片，器具如何辨認與存放">
+              <img src="./assets/c2/1562.webp" width="1600" height="899" alt="器具如何辨認與存放的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>刀具消毒櫃裡要乾淨、沒有積水。刀具與砧板可用顏色和用途表區分，讓工作人員拿取時能分清楚生食、熟食所用的器具。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1582">
+            <div class="figure-head"><span>洗好的食材使用清潔容器</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H26M22S">26:22</time></span></div>
+            <a class="open-frame" href="./assets/c2/1582.webp" aria-label="放大投影片，洗好的食材使用清潔容器">
+              <img src="./assets/c2/1582.webp" width="1600" height="899" alt="洗好的食材使用清潔容器的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>洗好的食材要盛在乾淨的塑膠籃或其他清潔容器。右圖洗好的食材碰到沾有汙垢的籃子，已洗淨的食材可能再次受到汙染。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1602">
+            <div class="figure-head"><span>工作檯上有哪些不相干的物品</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H26M42S">26:42</time></span></div>
+            <a class="open-frame" href="./assets/c2/1602.webp" aria-label="放大投影片，工作檯上有哪些不相干的物品">
+              <img src="./assets/c2/1602.webp" width="1600" height="899" alt="工作檯上有哪些不相干的物品的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>旁邊還在烹調時，膠帶和紙張等雜物要收進專區或專用容器，以免掉入鍋裡。盛取食材的勺子也要放在有蓋的乾淨容器中，避免直接碰檯面後又拿去舀食材。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1662">
+            <div class="figure-head"><span>生食放在熟食上方的風險</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H27M42S">27:42</time></span></div>
+            <a class="open-frame" href="./assets/c2/1662.webp" aria-label="放大投影片，生食放在熟食上方的風險">
+              <img src="./assets/c2/1662.webp" width="1600" height="899" alt="生食放在熟食上方的風險的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>生食與盛裝生食的容器都要和熟食、熟食容器分開。左圖的生食籃太靠近熟食推車，右圖把生食放在熟食容器上方。兩種擺法都可能讓生食或汁液掉進熟食。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1732">
+            <div class="figure-head"><span>製備時留意清潔用品</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H28M52S">28:52</time></span></div>
+            <a class="open-frame" href="./assets/c2/1732.webp" aria-label="放大投影片，製備時留意清潔用品">
+              <img src="./assets/c2/1732.webp" width="1600" height="899" alt="製備時留意清潔用品的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>等這一區的餐點製備結束、食材移開後，才使用清潔劑打掃。照片中的作業區仍在洗菜或烹調，同時有清潔劑或漂白水氣味，應先確認清潔和備餐作業有沒有分開。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1807">
+            <div class="figure-head"><span>分裝調味料：品名、效期與狀態</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H30M7S">30:07</time></span></div>
+            <a class="open-frame" href="./assets/c2/1807.webp" aria-label="放大投影片，分裝調味料：品名、效期與狀態">
+              <img src="./assets/c2/1807.webp" width="1600" height="899" alt="分裝調味料：品名、效期與狀態的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>調味料分裝後要在容器外標明<strong>品名與效期</strong>，讓工作人員拿取時能辨認。開蓋也要看容器內有沒有水氣、結塊等保存異常。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1877">
+            <div class="figure-head"><span>分裝容器與標籤的清潔</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H31M17S">31:17</time></span></div>
+            <a class="open-frame" href="./assets/c2/1877.webp" aria-label="放大投影片，分裝容器與標籤的清潔">
+              <img src="./assets/c2/1877.webp" width="1600" height="899" alt="分裝容器與標籤的清潔的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>即使分裝容器已標了地瓜粉、糖等品名，外層和標示牌也要保持清潔。圖中髒汙和油膩的容器及標示牌，接觸後可能把汙染帶到其他用具或食材。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1902">
+            <div class="figure-head"><span>出餐及配送車廂</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H31M42S">31:42</time></span></div>
+            <a class="open-frame" href="./assets/c2/1902.webp" aria-label="放大投影片，出餐及配送車廂">
+              <img src="./assets/c2/1902.webp" width="1600" height="899" alt="出餐及配送車廂的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>出餐前，確認作業區地面和送餐車廂乾淨。餐點在裝車和配送時都不能落地，並應避免日曬、雨淋。</p>
+            </figcaption>
+          </figure>
+        </section>
+        <nav class="section-pager" aria-label="小節切換">
+          <a class="section-pager--previous" href="./2-3.html" data-section-step="-1" data-slide-href="./2-3.html#slide-2657">
+            <span>上一節</span><strong>2.3 看環境、設備與清潔</strong>
+          </a>
+          <a class="section-pager--next" href="./2-5.html" data-section-step="1" data-slide-href="./2-5.html#slide-1927">
+            <span>下一節</span><strong>2.5 查常溫、冷藏與冷凍庫房</strong>
+          </a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <nav class="slide-controls slide-controls--reading" aria-label="投影片切換">
+    <button type="button" class="slide-step" data-slide-step="-1" aria-label="上一張投影片" aria-keyshortcuts="ArrowUp ArrowLeft" title="上一張（上鍵或左鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+    <output class="slide-position" data-slide-position aria-label="投影片進度"></output>
+    <button type="button" class="slide-step" data-slide-step="1" aria-label="下一張投影片" aria-keyshortcuts="ArrowDown ArrowRight" title="下一張（下鍵或右鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+  </nav>
+
+  <dialog class="lightbox" aria-label="投影片原圖">
+    <img id="frame-image" alt="">
+    <button class="lightbox-close" type="button" autofocus>關閉</button>
+  </dialog>
+</body>
+</html>

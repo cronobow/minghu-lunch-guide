@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b31">
+  <script src="./theme.js"></script>
+  <title>1.5 逐項核對食材與烹調方式｜115 年度午餐供應委員會線上研習資料站</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./lesson.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#slides">跳到投影片</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="site-home" href="./index.html">115 年度午餐供應委員會線上研習資料站</a>
+      <div class="masthead-actions">
+        <button type="button" id="menu-toggle" class="nav-toggle" aria-controls="lesson-sidebar" aria-expanded="false">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span>目錄</span>
+        </button>
+        <button type="button" id="theme-toggle" class="theme-toggle" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span class="theme-track" aria-hidden="true">
+            <span class="theme-thumb"></span>
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.95 13.34a9 9 0 0 1-10.29-10.29 9 9 0 1 0 10.29 10.29Z"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="lesson-layout">
+    <aside id="lesson-sidebar" class="sidebar">
+      <nav class="chapter-nav" aria-labelledby="chapter-nav-title">
+        <div class="sidebar-heading">
+          <h2 id="chapter-nav-title">課程目錄</h2>
+          <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="chapter-nav-content" aria-expanded="true" aria-label="收合課程目錄" title="收合課程目錄">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M9 5v14"></path>
+              <path class="sidebar-toggle-arrow" d="m16.5 9-3 3 3 3"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="chapter-nav-content">
+          <details class="course-toc" open>
+            <summary><span class="toc-number">1</span><span>對孩子成長有幫助的菜單審查</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./index.html"><span class="toc-number">1.1</span><span>收到菜單，先看哪些資料</span></a></li>
+              <li><a href="./1-2.html"><span class="toc-number">1.2</span><span>看懂六大類食物和營養份數</span></a></li>
+              <li><a href="./1-3.html"><span class="toc-number">1.3</span><span>讀懂午餐營養基準</span></a></li>
+              <li><a href="./1-4.html"><span class="toc-number">1.4</span><span>按年段核對各類食物</span></a></li>
+              <li><a href="./1-5.html" aria-current="page"><span class="toc-number">1.5</span><span>逐項核對食材與烹調方式</span></a></li>
+              <li><a href="./1-6.html"><span class="toc-number">1.6</span><span>比對月分析、退修與核准</span></a></li>
+              <li><a href="./1-7.html"><span class="toc-number">1.7</span><span>拿一份菜單練習審查</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc">
+            <summary><span class="toc-number">2</span><span>午餐監廚與訪廠注意事項</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./kitchen-visit.html"><span class="toc-number">2.1</span><span>訪廠前準備與入場</span></a></li>
+              <li><a href="./2-2.html"><span class="toc-number">2.2</span><span>看作業區、動線與人員衛生</span></a></li>
+              <li><a href="./2-3.html"><span class="toc-number">2.3</span><span>看環境、設備與清潔</span></a></li>
+              <li><a href="./2-4.html"><span class="toc-number">2.4</span><span>看前處理、烹調、配膳與出餐</span></a></li>
+              <li><a href="./2-5.html"><span class="toc-number">2.5</span><span>查常溫、冷藏與冷凍庫房</span></a></li>
+              <li><a href="./2-6.html"><span class="toc-number">2.6</span><span>核對文件、餐點留樣與缺失追蹤</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc">
+            <summary><span class="toc-number">3</span><span>認識校園食材登錄平臺</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./food-platform.html"><span class="toc-number">3.1</span><span>查指定學校的每日菜單</span></a></li>
+              <li><a href="./3-2.html"><span class="toc-number">3.2</span><span>從一道菜查食材、供應商與營養</span></a></li>
+              <li><a href="./3-3.html"><span class="toc-number">3.3</span><span>查標章、溯源碼與驗證狀態</span></a></li>
+              <li><a href="./3-4.html"><span class="toc-number">3.4</span><span>了解資料怎麼從驗收上傳</span></a></li>
+              <li><a href="./3-5.html"><span class="toc-number">3.5</span><span>判讀「無菜單資料」與「不供餐」</span></a></li>
+            </ol>
+          </details>
+        </div>
+      </nav>
+      <div class="sidebar-resize" tabindex="0" role="separator" aria-label="調整章節目錄寬度" aria-controls="lesson-sidebar" aria-orientation="vertical" aria-valuemin="216" aria-valuemax="360" aria-valuenow="248"></div>
+    </aside>
+    <main>
+      <div class="intro">
+        <div class="shell">
+          <p class="lesson-label">第一堂 · 對孩子成長有幫助的菜單審查</p>
+          <h1 id="section-title"><span class="heading-number">1.5</span> 逐項核對食材與烹調方式</h1>
+        </div>
+      </div>
+      <div id="slides" class="shell lesson-body">
+        <section class="slide-group" id="menu-check" tabindex="-1" aria-labelledby="section-title">
+          <aside class="section-summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">章節摘要</h2>
+            <ul>
+              <li>第 1–8 項看資料格式、菜名、食材標示、烹調流程、蔬食日用料和復熱。</li>
+              <li>第 9–15 項核對未精製主食、蔬菜、水果、乳品、魚肉加工品、油炸品和甜湯。</li>
+            </ul>
+          </aside>
+          <figure class="slide" id="slide-3672">
+            <div class="figure-head"><span>菜單建議格式</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H1M12S">1:01:12</time></span></div>
+            <a class="open-frame" href="./assets/c1/3672.webp" aria-label="放大投影片，菜單建議格式">
+              <img src="./assets/c1/3672.webp" width="640" height="480" alt="菜單建議格式的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>菜單依日期和星期列出主食、主菜、副菜、湯品和水果，蔬菜標出品名或顏色。逐項填寫全穀雜糧、豆魚蛋肉、蔬菜、油脂與堅果種子、水果及乳品的份數，並把字體調到家長和學生都能清楚讀取的大小。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-3947">
+            <div class="figure-head"><span>檢核表前半：菜名、食材與烹調流程</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H5M47S">1:05:47</time></span></div>
+            <a class="open-frame" href="./assets/c1/3947.webp" aria-label="放大投影片，檢核表前半：菜名、食材與烹調流程">
+              <img src="./assets/c1/3947.webp" width="640" height="480" alt="檢核表前半：菜名、食材與烹調流程的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>第 1–3 項先看菜單和食材明細的格式、菜名是否清楚、字體是否一致，再核對烹調流程。廠商要寫清楚裹粉預炸、過油再滷、蒸烤復熱或勾芡等步驟，才能看出實際用油情形。</p>
+              <p>第 4–5 項核對魚和肉是生鮮或調理食品、部位及是否帶骨。帶骨雞塊分到兩三塊，仍要看扣掉骨頭後的肉量。含加工品須標示製造廠商。</p>
+              <p>第 6–8 項看蔬菜品名或顏色、蔬食日是否有足量的黃豆、毛豆、黑豆或豆製品，以及餐點是否使用未復熱的產品。由廠商逐項自評，再由學校複核。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-4377">
+            <div class="figure-head"><span>檢核表後半：主食比例、加工品、油炸與甜湯</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H12M57S">1:12:57</time></span></div>
+            <a class="open-frame" href="./assets/c1/4377.webp" aria-label="放大投影片，檢核表後半：主食比例、加工品、油炸與甜湯">
+              <img src="./assets/c1/4377.webp" width="640" height="480" alt="檢核表後半：主食比例、加工品、油炸與甜湯的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>第 9–10 項核對主食和蔬菜。未精製全穀雜糧看週平均，檢核至少<strong>六分之一</strong>，理想是<strong>三分之一</strong>。例如主食 6 份，至少 1 份未精製，理想是 2 份。檢核表也列主食每週至少供應 1 次未精製來源。 蔬菜也要看品名或深淺色。檢核表以生重計，國小每餐 150–200 公克，國中及高中職每餐至少 200 公克。</p>
+              <p>第 11–15 項核對水果、乳品、魚肉加工品、油炸品和甜湯。這張檢核表列水果每週至少 2 次、奶類每週至少 1 次、油炸品每週至多 1–2 次、甜湯每週至多 1 次。</p>
+              <p><strong>魚類和肉類加工品合計每週最多 1 次。</strong>這一週如果已經開了魚丸，就不能再開香腸。</p>
+              <p>要留意<strong>黑輪</strong>的分類。很多人以為黑輪是屬於魚類加工品，但其實黑輪澱粉比例較高，審查菜單時應計入<strong>精製全穀雜糧類</strong>。</p>
+            </figcaption>
+          </figure>
+        </section>
+        <nav class="section-pager" aria-label="小節切換">
+          <a class="section-pager--previous" href="./1-4.html" data-section-step="-1" data-slide-href="./1-4.html#slide-3442">
+            <span>上一節</span><strong>1.4 按年段核對各類食物</strong>
+          </a>
+          <a class="section-pager--next" href="./1-6.html" data-section-step="1" data-slide-href="./1-6.html#slide-3762">
+            <span>下一節</span><strong>1.6 比對月分析、退修與核准</strong>
+          </a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <nav class="slide-controls slide-controls--reading" aria-label="投影片切換">
+    <button type="button" class="slide-step" data-slide-step="-1" aria-label="上一張投影片" aria-keyshortcuts="ArrowUp ArrowLeft" title="上一張（上鍵或左鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+    <output class="slide-position" data-slide-position aria-label="投影片進度"></output>
+    <button type="button" class="slide-step" data-slide-step="1" aria-label="下一張投影片" aria-keyshortcuts="ArrowDown ArrowRight" title="下一張（下鍵或右鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+  </nav>
+
+  <dialog class="lightbox" aria-label="投影片原圖">
+    <img id="frame-image" alt="">
+    <button class="lightbox-close" type="button" autofocus>關閉</button>
+  </dialog>
+</body>
+</html>

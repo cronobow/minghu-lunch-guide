@@ -1,0 +1,17 @@
+# Keep the public repository limited to the site and its deployment configuration.
+/*
+!/.gitignore
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/pages.yml
+!/menu-preview/
+/menu-preview/*
+!/menu-preview/*.html
+!/menu-preview/*.css
+!/menu-preview/*.js
+!/menu-preview/assets/
+/menu-preview/assets/**
+!/menu-preview/assets/**/
+!/menu-preview/assets/**/*.webp

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b31">
+  <script src="./theme.js"></script>
+  <title>1.7 拿一份菜單練習審查｜115 年度午餐供應委員會線上研習資料站</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./lesson.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#slides">跳到投影片</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="site-home" href="./index.html">115 年度午餐供應委員會線上研習資料站</a>
+      <div class="masthead-actions">
+        <button type="button" id="menu-toggle" class="nav-toggle" aria-controls="lesson-sidebar" aria-expanded="false">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span>目錄</span>
+        </button>
+        <button type="button" id="theme-toggle" class="theme-toggle" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span class="theme-track" aria-hidden="true">
+            <span class="theme-thumb"></span>
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.95 13.34a9 9 0 0 1-10.29-10.29 9 9 0 1 0 10.29 10.29Z"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="lesson-layout">
+    <aside id="lesson-sidebar" class="sidebar">
+      <nav class="chapter-nav" aria-labelledby="chapter-nav-title">
+        <div class="sidebar-heading">
+          <h2 id="chapter-nav-title">課程目錄</h2>
+          <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="chapter-nav-content" aria-expanded="true" aria-label="收合課程目錄" title="收合課程目錄">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M9 5v14"></path>
+              <path class="sidebar-toggle-arrow" d="m16.5 9-3 3 3 3"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="chapter-nav-content">
+          <details class="course-toc" open>
+            <summary><span class="toc-number">1</span><span>對孩子成長有幫助的菜單審查</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./index.html"><span class="toc-number">1.1</span><span>收到菜單，先看哪些資料</span></a></li>
+              <li><a href="./1-2.html"><span class="toc-number">1.2</span><span>看懂六大類食物和營養份數</span></a></li>
+              <li><a href="./1-3.html"><span class="toc-number">1.3</span><span>讀懂午餐營養基準</span></a></li>
+              <li><a href="./1-4.html"><span class="toc-number">1.4</span><span>按年段核對各類食物</span></a></li>
+              <li><a href="./1-5.html"><span class="toc-number">1.5</span><span>逐項核對食材與烹調方式</span></a></li>
+              <li><a href="./1-6.html"><span class="toc-number">1.6</span><span>比對月分析、退修與核准</span></a></li>
+              <li><a href="./1-7.html" aria-current="page"><span class="toc-number">1.7</span><span>拿一份菜單練習審查</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc">
+            <summary><span class="toc-number">2</span><span>午餐監廚與訪廠注意事項</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./kitchen-visit.html"><span class="toc-number">2.1</span><span>訪廠前準備與入場</span></a></li>
+              <li><a href="./2-2.html"><span class="toc-number">2.2</span><span>看作業區、動線與人員衛生</span></a></li>
+              <li><a href="./2-3.html"><span class="toc-number">2.3</span><span>看環境、設備與清潔</span></a></li>
+              <li><a href="./2-4.html"><span class="toc-number">2.4</span><span>看前處理、烹調、配膳與出餐</span></a></li>
+              <li><a href="./2-5.html"><span class="toc-number">2.5</span><span>查常溫、冷藏與冷凍庫房</span></a></li>
+              <li><a href="./2-6.html"><span class="toc-number">2.6</span><span>核對文件、餐點留樣與缺失追蹤</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc">
+            <summary><span class="toc-number">3</span><span>認識校園食材登錄平臺</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./food-platform.html"><span class="toc-number">3.1</span><span>查指定學校的每日菜單</span></a></li>
+              <li><a href="./3-2.html"><span class="toc-number">3.2</span><span>從一道菜查食材、供應商與營養</span></a></li>
+              <li><a href="./3-3.html"><span class="toc-number">3.3</span><span>查標章、溯源碼與驗證狀態</span></a></li>
+              <li><a href="./3-4.html"><span class="toc-number">3.4</span><span>了解資料怎麼從驗收上傳</span></a></li>
+              <li><a href="./3-5.html"><span class="toc-number">3.5</span><span>判讀「無菜單資料」與「不供餐」</span></a></li>
+            </ol>
+          </details>
+        </div>
+      </nav>
+      <div class="sidebar-resize" tabindex="0" role="separator" aria-label="調整章節目錄寬度" aria-controls="lesson-sidebar" aria-orientation="vertical" aria-valuemin="216" aria-valuemax="360" aria-valuenow="248"></div>
+    </aside>
+    <main>
+      <div class="intro">
+        <div class="shell">
+          <p class="lesson-label">第一堂 · 對孩子成長有幫助的菜單審查</p>
+          <h1 id="section-title"><span class="heading-number">1.7</span> 拿一份菜單練習審查</h1>
+        </div>
+      </div>
+      <div id="slides" class="shell lesson-body">
+        <section class="slide-group" id="practice" tabindex="-1" aria-labelledby="section-title">
+          <aside class="section-summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">章節摘要</h2>
+            <p>先依年段選題，再從餐盤練習抓主食、豆魚蛋肉和蔬菜的份量。二年級這題的主食答案是雜糧飯 1 又 1/8 碗。</p>
+          </aside>
+          <figure class="slide" id="slide-4697">
+            <div class="figure-head"><span>課程示範的營養教育教材</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H18M17S">1:18:17</time></span></div>
+            <a class="open-frame" href="./assets/c1/4697.webp" aria-label="放大投影片，課程示範的營養教育教材">
+              <img src="./assets/c1/4697.webp" width="640" height="480" alt="課程示範的營養教育教材的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>我們在「臺北市學校午餐營養探索樂園」準備了食物份量的延伸教材。可掃投影片上的 QR Code，用電腦下載 ZIP 檔，再開啟「定量打菜健康吃午餐」，練習選出符合年段的份量。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-4737">
+            <div class="figure-head"><span>定量打菜：挑選適用年段</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H18M57S">1:18:57</time></span></div>
+            <a class="open-frame" href="./assets/c1/4737.webp" aria-label="放大投影片，定量打菜：挑選適用年段">
+              <img src="./assets/c1/4737.webp" width="640" height="480" alt="定量打菜：挑選適用年段的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>按播放後，先選<strong>國小 1–3 年級</strong>或<strong>4–6 年級</strong>的題目，再開始挑戰。我們先做 1–3 年級的題目，看看這個年段的孩子午餐要打多少。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-4752">
+            <div class="figure-head"><span>在餐盤選主食、主菜、副菜與青菜</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H19M12S">1:19:12</time></span></div>
+            <a class="open-frame" href="./assets/c1/4752.webp" aria-label="放大投影片，在餐盤選主食、主菜、副菜與青菜">
+              <img src="./assets/c1/4752.webp" width="640" height="480" alt="在餐盤選主食、主菜、副菜與青菜的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>按「點此開始挑戰」，從餐盤上的主食、主菜、副菜和青菜選擇適合的份量。這一題以國小低年段為例，先從主食開始選。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-4767">
+            <div class="figure-head"><span>二年級的主食練習</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H19M27S">1:19:27</time></span></div>
+            <a class="open-frame" href="./assets/c1/4767.webp" aria-label="放大投影片，二年級的主食練習">
+              <img src="./assets/c1/4767.webp" width="640" height="480" alt="二年級的主食練習的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>阿昕是國小<strong>二年級</strong>。選一碗炒麵時，這題只算 <strong>2 份</strong>全穀雜糧，畫面會打叉。選<strong>雜糧飯 1 又 1/8 碗</strong>，才是這題的答案。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-4812">
+            <div class="figure-head"><span>從答案回看餐盤的各類份數</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H20M12S">1:20:12</time></span></div>
+            <a class="open-frame" href="./assets/c1/4812.webp" aria-label="放大投影片，從答案回看餐盤的各類份數">
+              <img src="./assets/c1/4812.webp" width="640" height="480" alt="從答案回看餐盤的各類份數的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>完成後可看 1–3 年級這道練習題的餐盤。畫面把這套餐點列為<strong>主食 4.5–5 份、豆魚蛋肉 2 份、蔬菜 1.5 份</strong>，可以對照打進餐盤後的樣子。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-4827">
+            <div class="figure-head"><span>豆魚蛋肉的一份怎麼想像</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H20M27S">1:20:27</time></span></div>
+            <a class="open-frame" href="./assets/c1/4827.webp" aria-label="放大投影片，豆魚蛋肉的一份怎麼想像">
+              <img src="./assets/c1/4827.webp" width="640" height="480" alt="豆魚蛋肉的一份怎麼想像的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>一份豆魚蛋肉類，可以先想成約<strong>半個掌心</strong>。投影片舉例有板豆腐 2 格、豆皮半塊、魚 1 兩、雞蛋 1 顆或肉 1 兩。兩份約是一個掌心，方便各位看菜單或餐盤時估量。豆皮和魚都建議少用油炸。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-4877">
+            <div class="figure-head"><span>豆魚蛋肉的選擇順序</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H21M17S">1:21:17</time></span></div>
+            <a class="open-frame" href="./assets/c1/4877.webp" aria-label="放大投影片，豆魚蛋肉的選擇順序">
+              <img src="./assets/c1/4877.webp" width="640" height="480" alt="豆魚蛋肉的選擇順序的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>選蛋白質食物時，先選豆類和豆製品，再選魚與海鮮、蛋，最後選肉類。肉類可以先考慮脂肪較少的部位，整體以少油炸、少加工為原則。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-5002">
+            <div class="figure-head"><span>把午餐當作飲食教育</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT1H23M22S">1:23:22</time></span></div>
+            <a class="open-frame" href="./assets/c1/5002.webp" aria-label="放大投影片，把午餐當作飲食教育">
+              <img src="./assets/c1/5002.webp" width="640" height="480" alt="把午餐當作飲食教育的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>菜單審查是學校午餐供應的第一步。把餐點設計得符合學生需要，再由學校營養師把關。平常也可以從孩子每天吃的午餐教他們認識食材、份量與搭配，把健康飲食從小學起。</p>
+            </figcaption>
+          </figure>
+        </section>
+        <nav class="section-pager" aria-label="小節切換">
+          <a class="section-pager--previous" href="./1-6.html" data-section-step="-1" data-slide-href="./1-6.html#slide-3587">
+            <span>上一節</span><strong>1.6 比對月分析、退修與核准</strong>
+          </a>
+          <a class="section-pager--next" href="./kitchen-visit.html" data-section-step="1" data-slide-href="./kitchen-visit.html#slide-17">
+            <span>下一節</span><strong>2.1 訪廠前準備與入場</strong>
+          </a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <nav class="slide-controls slide-controls--reading" aria-label="投影片切換">
+    <button type="button" class="slide-step" data-slide-step="-1" aria-label="上一張投影片" aria-keyshortcuts="ArrowUp ArrowLeft" title="上一張（上鍵或左鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+    <output class="slide-position" data-slide-position aria-label="投影片進度"></output>
+    <button type="button" class="slide-step" data-slide-step="1" aria-label="下一張投影片" aria-keyshortcuts="ArrowDown ArrowRight" title="下一張（下鍵或右鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+  </nav>
+
+  <dialog class="lightbox" aria-label="投影片原圖">
+    <img id="frame-image" alt="">
+    <button class="lightbox-close" type="button" autofocus>關閉</button>
+  </dialog>
+</body>
+</html>

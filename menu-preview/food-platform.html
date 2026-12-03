@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b31">
+  <script src="./theme.js"></script>
+  <title>3.1 查指定學校的每日菜單｜115 年度午餐供應委員會線上研習資料站</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./lesson.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#slides">跳到投影片</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="site-home" href="./index.html">115 年度午餐供應委員會線上研習資料站</a>
+      <div class="masthead-actions">
+        <button type="button" id="menu-toggle" class="nav-toggle" aria-controls="lesson-sidebar" aria-expanded="false">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span>目錄</span>
+        </button>
+        <button type="button" id="theme-toggle" class="theme-toggle" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span class="theme-track" aria-hidden="true">
+            <span class="theme-thumb"></span>
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.95 13.34a9 9 0 0 1-10.29-10.29 9 9 0 1 0 10.29 10.29Z"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="lesson-layout">
+    <aside id="lesson-sidebar" class="sidebar">
+      <nav class="chapter-nav" aria-labelledby="chapter-nav-title">
+        <div class="sidebar-heading">
+          <h2 id="chapter-nav-title">課程目錄</h2>
+          <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="chapter-nav-content" aria-expanded="true" aria-label="收合課程目錄" title="收合課程目錄">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M9 5v14"></path>
+              <path class="sidebar-toggle-arrow" d="m16.5 9-3 3 3 3"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="chapter-nav-content">
+          <details class="course-toc">
+            <summary><span class="toc-number">1</span><span>對孩子成長有幫助的菜單審查</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./index.html"><span class="toc-number">1.1</span><span>收到菜單，先看哪些資料</span></a></li>
+              <li><a href="./1-2.html"><span class="toc-number">1.2</span><span>看懂六大類食物和營養份數</span></a></li>
+              <li><a href="./1-3.html"><span class="toc-number">1.3</span><span>讀懂午餐營養基準</span></a></li>
+              <li><a href="./1-4.html"><span class="toc-number">1.4</span><span>按年段核對各類食物</span></a></li>
+              <li><a href="./1-5.html"><span class="toc-number">1.5</span><span>逐項核對食材與烹調方式</span></a></li>
+              <li><a href="./1-6.html"><span class="toc-number">1.6</span><span>比對月分析、退修與核准</span></a></li>
+              <li><a href="./1-7.html"><span class="toc-number">1.7</span><span>拿一份菜單練習審查</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc">
+            <summary><span class="toc-number">2</span><span>午餐監廚與訪廠注意事項</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./kitchen-visit.html"><span class="toc-number">2.1</span><span>訪廠前準備與入場</span></a></li>
+              <li><a href="./2-2.html"><span class="toc-number">2.2</span><span>看作業區、動線與人員衛生</span></a></li>
+              <li><a href="./2-3.html"><span class="toc-number">2.3</span><span>看環境、設備與清潔</span></a></li>
+              <li><a href="./2-4.html"><span class="toc-number">2.4</span><span>看前處理、烹調、配膳與出餐</span></a></li>
+              <li><a href="./2-5.html"><span class="toc-number">2.5</span><span>查常溫、冷藏與冷凍庫房</span></a></li>
+              <li><a href="./2-6.html"><span class="toc-number">2.6</span><span>核對文件、餐點留樣與缺失追蹤</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc" open>
+            <summary><span class="toc-number">3</span><span>認識校園食材登錄平臺</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./food-platform.html" aria-current="page"><span class="toc-number">3.1</span><span>查指定學校的每日菜單</span></a></li>
+              <li><a href="./3-2.html"><span class="toc-number">3.2</span><span>從一道菜查食材、供應商與營養</span></a></li>
+              <li><a href="./3-3.html"><span class="toc-number">3.3</span><span>查標章、溯源碼與驗證狀態</span></a></li>
+              <li><a href="./3-4.html"><span class="toc-number">3.4</span><span>了解資料怎麼從驗收上傳</span></a></li>
+              <li><a href="./3-5.html"><span class="toc-number">3.5</span><span>判讀「無菜單資料」與「不供餐」</span></a></li>
+            </ol>
+          </details>
+        </div>
+      </nav>
+      <div class="sidebar-resize" tabindex="0" role="separator" aria-label="調整章節目錄寬度" aria-controls="lesson-sidebar" aria-orientation="vertical" aria-valuemin="216" aria-valuemax="360" aria-valuenow="248"></div>
+    </aside>
+    <main>
+      <div class="intro">
+        <div class="shell">
+          <p class="lesson-label">第三堂 · 認識校園食材登錄平臺</p>
+          <h1 id="section-title"><span class="heading-number">3.1</span> 查指定學校的每日菜單</h1>
+        </div>
+      </div>
+      <div id="slides" class="shell lesson-body">
+        <section class="slide-group" id="daily-menu" tabindex="-1" aria-labelledby="section-title">
+          <aside class="section-summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">章節摘要</h2>
+            <ol>
+              <li>點「查詢學校菜單」，選日期、縣市、教育階段和學校。</li>
+              <li>看到結果後先核對日期、餐別和供餐單位，再點菜名看照片及食材。</li>
+            </ol>
+          </aside>
+          <div class="sample-group" id="search" tabindex="-1" aria-labelledby="search-title">
+          <h3 id="search-title">查詢方式</h3>
+          <figure class="slide" id="slide-1">
+            <div class="figure-head"><span>第 5 頁 · 查詢入口</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT10M15S">10:15</time></span></div>
+            <a class="open-frame" href="./assets/search.webp" aria-label="放大第 5 頁投影片，查詢入口">
+              <img src="./assets/search.webp" width="1600" height="899" alt="投影片標示首頁的查詢學校菜單按鈕，表單依序選日期、縣市、教育階段和學校，再按資料查詢">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>想知道孩子今天吃什麼，可以拿手機跟著操作。打開校園食材登錄平臺 3.0，點右上角的<strong>「查詢學校菜單」</strong>。</p>
+              <p>選要查的日期、縣市、教育階段及學校名稱，再按<strong>「資料查詢」</strong>。如果查的是未來日期，有沒有結果要看當天的資料是否已經公開。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-2">
+            <div class="figure-head"><span>第 6 頁 · 景美國小範例</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT11M58S">11:58</time></span></div>
+            <a class="open-frame" href="./assets/example.webp" aria-label="放大第 6 頁投影片，景美國小範例">
+              <img src="./assets/example.webp" width="1600" height="899" alt="查詢表單已選 2026 年 7 月 27 日、臺北市、國小及臺北市文山區景美國小" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>我們來查<strong>2026 年 7 月 27 日</strong>的午餐。日期選 7 月 27 日，縣市選「臺北市」，教育階段選「國小」，學校選「臺北市文山區景美國小」，再按「資料查詢」，就能看到當天的菜單和食材。</p>
+            </figcaption>
+          </figure>
+        </div>
+          <div class="sample-group" id="results" tabindex="-1" aria-labelledby="results-title">
+          <h3 id="results-title">核對結果</h3>
+          <figure class="slide" id="slide-3">
+            <div class="figure-head"><span>第 7 頁 · 學校、日期、餐別與供餐單位</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT12M42S">12:42</time></span></div>
+            <a class="open-frame" href="./assets/results.webp" aria-label="放大第 7 頁投影片，核對查詢結果">
+              <img src="./assets/results.webp" width="1600" height="899" alt="景美國小的結果頁，標出學校、可切換的日期、午餐餐別及供餐單位" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>結果出來後，先核對左上角的學校和右上角的日期。日期旁的左箭頭往前一天，右箭頭往後一天。接著確認要看午餐還是晚餐。</p>
+              <p>景美國小這天的午餐有<strong>1 個供餐單位、9 筆食譜</strong>。如果學校有多個供餐單位，請先切換到孩子的供餐單位，再看食譜清單。</p>
+            </figcaption>
+          </figure>
+        </div>
+          <div class="sample-group" id="recipes" tabindex="-1" aria-labelledby="recipes-title">
+          <h3 id="recipes-title">菜色與食材</h3>
+          <figure class="slide" id="slide-4">
+            <div class="figure-head"><span>第 8 頁 · 本餐食譜清單</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT15M20S">15:20</time></span></div>
+            <a class="open-frame" href="./assets/recipes.webp" aria-label="放大第 8 頁投影片，本餐食譜清單">
+              <img src="./assets/recipes.webp" width="1600" height="899" alt="九道食譜分列於投影片，素食筍片湯出現在副菜，另一道筍片湯列在湯品" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>「本餐食譜／食材」列出當天 <strong>9 筆食譜</strong>。主食是麥片飯，主菜有沙茶肉片和沙茶豆干（素），副菜有玉米炒蛋、素炒四色（素）及筍片湯（素），蔬菜是有機黑葉白菜，附餐是鳳梨。</p>
+              <p>一般筍片湯用<strong>箭竹筍和龍骨</strong>，放在「湯品」。素食筍片湯的食材是箭竹筍，因為湯品只有一個欄位，所以我們把素湯放在「副菜」。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-5">
+            <div class="figure-head"><span>第 9 頁 · 麥片飯的照片與原料</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT15M56S">15:56</time></span></div>
+            <a class="open-frame" href="./assets/menu.webp" aria-label="放大第 9 頁投影片，麥片飯的照片與原料">
+              <img src="./assets/menu.webp" width="1600" height="899" alt="麥片飯的食譜詳細資訊，附菜色照片及白米、糙米、麥片三項原料" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>每道菜旁都有當天拍的菜色照片，可以看餐點盛裝的樣子。點選左側的<strong>麥片飯</strong>，右側顯示照片，下面的食材表列出白米、糙米和麥片。</p>
+            </figcaption>
+          </figure>
+        </div>
+          <figure class="slide" id="slide-312">
+            <div class="figure-head"><span>首頁還能找到的資源</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H5M12S">05:12</time></span></div>
+            <a class="open-frame" href="./assets/c3/312.webp" aria-label="放大投影片，首頁還能找到的資源">
+              <img src="./assets/c3/312.webp" width="1600" height="899" alt="首頁還能找到的資源的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>首頁上方可以找政策、營養與供餐指引、採購契約範本，也有各地午餐食譜、飲食教育、午餐輔導及人員訓練資源。家長可以和孩子一起看食育資料。</p>
+              <p>切換縣市時，也可以用圓餅圖查看當地學校各種午餐供應型態的分布。</p>
+            </figcaption>
+          </figure>
+        </section>
+        <nav class="section-pager" aria-label="小節切換">
+          <a class="section-pager--previous" href="./2-6.html" data-section-step="-1" data-slide-href="./2-6.html#slide-2952">
+            <span>上一節</span><strong>2.6 核對文件、餐點留樣與缺失追蹤</strong>
+          </a>
+          <a class="section-pager--next" href="./3-2.html" data-section-step="1" data-slide-href="./3-2.html#slide-972">
+            <span>下一節</span><strong>3.2 從一道菜查食材、供應商與營養</strong>
+          </a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <nav class="slide-controls slide-controls--reading" aria-label="投影片切換">
+    <button type="button" class="slide-step" data-slide-step="-1" aria-label="上一張投影片" aria-keyshortcuts="ArrowUp ArrowLeft" title="上一張（上鍵或左鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+    <output class="slide-position" data-slide-position aria-label="投影片進度"></output>
+    <button type="button" class="slide-step" data-slide-step="1" aria-label="下一張投影片" aria-keyshortcuts="ArrowDown ArrowRight" title="下一張（下鍵或右鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+  </nav>
+
+  <dialog class="lightbox" aria-label="投影片原圖">
+    <img id="frame-image" alt="">
+    <button class="lightbox-close" type="button" autofocus>關閉</button>
+  </dialog>
+</body>
+</html>

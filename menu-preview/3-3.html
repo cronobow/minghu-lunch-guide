@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b31">
+  <script src="./theme.js"></script>
+  <title>3.3 查標章、溯源碼與驗證狀態｜115 年度午餐供應委員會線上研習資料站</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./lesson.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#slides">跳到投影片</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="site-home" href="./index.html">115 年度午餐供應委員會線上研習資料站</a>
+      <div class="masthead-actions">
+        <button type="button" id="menu-toggle" class="nav-toggle" aria-controls="lesson-sidebar" aria-expanded="false">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span>目錄</span>
+        </button>
+        <button type="button" id="theme-toggle" class="theme-toggle" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span class="theme-track" aria-hidden="true">
+            <span class="theme-thumb"></span>
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.95 13.34a9 9 0 0 1-10.29-10.29 9 9 0 1 0 10.29 10.29Z"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="lesson-layout">
+    <aside id="lesson-sidebar" class="sidebar">
+      <nav class="chapter-nav" aria-labelledby="chapter-nav-title">
+        <div class="sidebar-heading">
+          <h2 id="chapter-nav-title">課程目錄</h2>
+          <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="chapter-nav-content" aria-expanded="true" aria-label="收合課程目錄" title="收合課程目錄">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M9 5v14"></path>
+              <path class="sidebar-toggle-arrow" d="m16.5 9-3 3 3 3"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="chapter-nav-content">
+          <details class="course-toc">
+            <summary><span class="toc-number">1</span><span>對孩子成長有幫助的菜單審查</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./index.html"><span class="toc-number">1.1</span><span>收到菜單，先看哪些資料</span></a></li>
+              <li><a href="./1-2.html"><span class="toc-number">1.2</span><span>看懂六大類食物和營養份數</span></a></li>
+              <li><a href="./1-3.html"><span class="toc-number">1.3</span><span>讀懂午餐營養基準</span></a></li>
+              <li><a href="./1-4.html"><span class="toc-number">1.4</span><span>按年段核對各類食物</span></a></li>
+              <li><a href="./1-5.html"><span class="toc-number">1.5</span><span>逐項核對食材與烹調方式</span></a></li>
+              <li><a href="./1-6.html"><span class="toc-number">1.6</span><span>比對月分析、退修與核准</span></a></li>
+              <li><a href="./1-7.html"><span class="toc-number">1.7</span><span>拿一份菜單練習審查</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc">
+            <summary><span class="toc-number">2</span><span>午餐監廚與訪廠注意事項</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./kitchen-visit.html"><span class="toc-number">2.1</span><span>訪廠前準備與入場</span></a></li>
+              <li><a href="./2-2.html"><span class="toc-number">2.2</span><span>看作業區、動線與人員衛生</span></a></li>
+              <li><a href="./2-3.html"><span class="toc-number">2.3</span><span>看環境、設備與清潔</span></a></li>
+              <li><a href="./2-4.html"><span class="toc-number">2.4</span><span>看前處理、烹調、配膳與出餐</span></a></li>
+              <li><a href="./2-5.html"><span class="toc-number">2.5</span><span>查常溫、冷藏與冷凍庫房</span></a></li>
+              <li><a href="./2-6.html"><span class="toc-number">2.6</span><span>核對文件、餐點留樣與缺失追蹤</span></a></li>
+            </ol>
+          </details>
+          <details class="course-toc" open>
+            <summary><span class="toc-number">3</span><span>認識校園食材登錄平臺</span></summary>
+            <ol class="chapter-list">
+              <li><a href="./food-platform.html"><span class="toc-number">3.1</span><span>查指定學校的每日菜單</span></a></li>
+              <li><a href="./3-2.html"><span class="toc-number">3.2</span><span>從一道菜查食材、供應商與營養</span></a></li>
+              <li><a href="./3-3.html" aria-current="page"><span class="toc-number">3.3</span><span>查標章、溯源碼與驗證狀態</span></a></li>
+              <li><a href="./3-4.html"><span class="toc-number">3.4</span><span>了解資料怎麼從驗收上傳</span></a></li>
+              <li><a href="./3-5.html"><span class="toc-number">3.5</span><span>判讀「無菜單資料」與「不供餐」</span></a></li>
+            </ol>
+          </details>
+        </div>
+      </nav>
+      <div class="sidebar-resize" tabindex="0" role="separator" aria-label="調整章節目錄寬度" aria-controls="lesson-sidebar" aria-orientation="vertical" aria-valuemin="216" aria-valuemax="360" aria-valuenow="248"></div>
+    </aside>
+    <main>
+      <div class="intro">
+        <div class="shell">
+          <p class="lesson-label">第三堂 · 認識校園食材登錄平臺</p>
+          <h1 id="section-title"><span class="heading-number">3.3</span> 查標章、溯源碼與驗證狀態</h1>
+        </div>
+      </div>
+      <div id="slides" class="shell lesson-body">
+        <section class="slide-group" id="traceability" tabindex="-1" aria-labelledby="section-title">
+          <aside class="section-summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">章節摘要</h2>
+            <ul>
+              <li>三章一Q包括有機、產銷履歷、CAS 三種標章，以及生產追溯標示。</li>
+              <li>從食材那一列點開連結，核對品項、編號和驗證或溯源狀態。</li>
+            </ul>
+          </aside>
+          <figure class="slide" id="slide-1317">
+            <div class="figure-head"><span>認識三章一Q</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H21M57S">21:57</time></span></div>
+            <a class="open-frame" href="./assets/c3/1317.webp" aria-label="放大投影片，認識三章一Q">
+              <img src="./assets/c3/1317.webp" width="1600" height="899" alt="認識三章一Q的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p><strong>三章</strong>是產銷履歷農產品標章（TAP）、臺灣有機農產品標章和臺灣優良農產品標章（CAS）。產銷履歷可追查生產紀錄，有機標章可查有機驗證，CAS 可查國產品項與驗證資訊。</p>
+              <p><strong>一Q</strong>是生產追溯標示。以蔬菜為例，掃描溯源農糧產品的 QR Code，可以查到生產者、產地等來源資料。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1662">
+            <div class="figure-head"><span>沙茶肉片有不同食材與標示</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H27M42S">27:42</time></span></div>
+            <a class="open-frame" href="./assets/c3/1662.webp" aria-label="放大投影片，沙茶肉片有不同食材與標示">
+              <img src="./assets/c3/1662.webp" width="1600" height="899" alt="沙茶肉片有不同食材與標示的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>用我們午餐的<strong>沙茶肉片</strong>來看，同一道菜的每項食材有各自的標示。蔥那一列是「溯源農糧產品」，肉片那一列是「臺灣優良農產品（CAS）」。要追哪一項，就點哪一列的連結。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1682">
+            <div class="figure-head"><span>循蔥的溯源資料查看生產者</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H28M2S">28:02</time></span></div>
+            <figcaption>
+              <p>點開蔥的「溯源農糧產品」，先看上方的溯源編號和狀態。往下還能看生產者、產品及產地，找出蔥是哪裡來的。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1712">
+            <div class="figure-head"><span>肉品的 CAS 品項與驗證資訊</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H28M32S">28:32</time></span></div>
+            <figcaption>
+              <p>從肉片那一列點進 <strong>CAS</strong>，先看驗證編號和狀態，再核對下方產品類別、種類和名稱。畫面示例顯示一筆「冷凍豬肉」的骨類品項。驗收時要逐項確認登錄的驗證資料和手上收到的品項是否相符。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1772">
+            <div class="figure-head"><span>從有機黑葉白菜點進標章</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H29M32S">29:32</time></span></div>
+            <a class="open-frame" href="./assets/c3/1772.webp" aria-label="放大投影片，從有機黑葉白菜點進標章">
+              <img src="./assets/c3/1772.webp" width="1600" height="899" alt="從有機黑葉白菜點進標章的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>回到菜單選「有機黑葉白菜」，在黑葉白菜的食材列點<strong>「臺灣有機農產品」</strong>，就能打開這筆食材的驗證資料。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1787">
+            <div class="figure-head"><span>在驗證紀錄核對蔬菜品項</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H29M47S">29:47</time></span></div>
+            <figcaption>
+              <p>打開黑葉白菜的有機驗證資料後，可以核對品項、驗證單位、證書有效截止日及認證狀態。這張範例的狀態列是「通過」，查其他供餐日期或食材時，也要看對應的那一筆。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1832">
+            <div class="figure-head"><span>從筍片湯找到要查的食材</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H30M32S">30:32</time></span></div>
+            <a class="open-frame" href="./assets/c3/1832.webp" aria-label="放大投影片，從筍片湯找到要查的食材">
+              <img src="./assets/c3/1832.webp" width="1600" height="899" alt="從筍片湯找到要查的食材的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>選「筍片湯」就能看到<strong>箭竹筍和龍骨</strong>兩列。箭竹筍要點「產銷履歷」，龍骨要點「臺灣優良農產品（CAS）」。我們先從箭竹筍這一列追查。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1842">
+            <div class="figure-head"><span>讀湯品食材的溯源紀錄</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H30M42S">30:42</time></span></div>
+            <figcaption>
+              <p>點開箭竹筍的產銷履歷，這筆登錄品名是「截切竹筍」。頁面列有履歷條碼、產地、生產者、包裝或出貨日期、驗證單位和有效日期，可對照這批食材的來源。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1867">
+            <div class="figure-head"><span>附餐鳳梨也能從食材欄追查</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H31M7S">31:07</time></span></div>
+            <a class="open-frame" href="./assets/c3/1867.webp" aria-label="放大投影片，附餐鳳梨也能從食材欄追查">
+              <img src="./assets/c3/1867.webp" width="1600" height="899" alt="附餐鳳梨也能從食材欄追查的課程畫面" loading="lazy">
+              <span class="frame-overlay" aria-hidden="true"><span class="frame-action"></span></span>
+            </a>
+            <figcaption>
+              <p>附餐也可以追查。選「鳳梨」後，先確認食材列的產地和供應商，再點「溯源農糧產品」，查這份水果從哪裡來。</p>
+            </figcaption>
+          </figure>
+          <figure class="slide" id="slide-1877">
+            <div class="figure-head"><span>鳳梨的來源與驗證資料</span><span class="frame-time"><span>原影片時間碼</span><time datetime="PT0H31M17S">31:17</time></span></div>
+            <figcaption>
+              <p>打開鳳梨的溯源頁，可看溯源編號、狀態和生產者的資料，再對照上一頁的產地與供應商。這些是學校供餐時登錄、家長可以往下查的來源資訊。</p>
+            </figcaption>
+          </figure>
+        </section>
+        <nav class="section-pager" aria-label="小節切換">
+          <a class="section-pager--previous" href="./3-2.html" data-section-step="-1" data-slide-href="./3-2.html#slide-1217">
+            <span>上一節</span><strong>3.2 從一道菜查食材、供應商與營養</strong>
+          </a>
+          <a class="section-pager--next" href="./3-4.html" data-section-step="1" data-slide-href="./3-4.html#morning-inspection">
+            <span>下一節</span><strong>3.4 了解資料怎麼從驗收上傳</strong>
+          </a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <nav class="slide-controls slide-controls--reading" aria-label="投影片切換">
+    <button type="button" class="slide-step" data-slide-step="-1" aria-label="上一張投影片" aria-keyshortcuts="ArrowUp ArrowLeft" title="上一張（上鍵或左鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+    <output class="slide-position" data-slide-position aria-label="投影片進度"></output>
+    <button type="button" class="slide-step" data-slide-step="1" aria-label="下一張投影片" aria-keyshortcuts="ArrowDown ArrowRight" title="下一張（下鍵或右鍵）" disabled><span class="step-icon" aria-hidden="true"></span></button>
+  </nav>
+
+  <dialog class="lightbox" aria-label="投影片原圖">
+    <img id="frame-image" alt="">
+    <button class="lightbox-close" type="button" autofocus>關閉</button>
+  </dialog>
+</body>
+</html>
