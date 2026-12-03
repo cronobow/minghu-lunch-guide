@@ -497,6 +497,10 @@ h1 .heading-number { color: var(--accent); font-size: .82em; margin-inline-end: 
   .intro { margin-inline: 1rem; }
   .intro > .shell { width: 100%; }
   .site-home { font-size: .875rem; }
+  figcaption p {
+    text-wrap: wrap;
+    hanging-punctuation: allow-end;
+  }
   .lesson-body { --slide-bottom-space: calc(max(.55rem, env(safe-area-inset-bottom)) + 3.85rem); padding-bottom: calc(5rem + var(--slide-scroll-room, 0px)); }
 }
 
