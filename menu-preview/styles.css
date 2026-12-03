@@ -528,3 +528,15 @@ h1 .heading-number { color: var(--accent); font-size: .82em; margin-inline-end: 
 .section-pager--previous { grid-column: 1; }
 .section-pager--next { grid-column: 2; text-align: right; }
 .section-pager a strong { font-size: .95rem; }
+
+.site-footer {
+  margin-top: 1.5rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.6;
+  text-align: center;
+}
+.site-footer p { text-wrap: pretty; }
+.site-footer strong { color: var(--forest); font-weight: 600; }
